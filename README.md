@@ -340,8 +340,8 @@ Experiment responsibly, learn something new, and have fun building!
 
 ---
 
-*Liked this project? Check out my YouTube channel, [SomethingBAD Labs!]([https://www.youtube.com/@somethingBAD_Labs](https://www.youtube.com/@something_BAD)), for more electronics, embedded systems, and mechatronics projects.*
+*Liked this project? Check out my YouTube channel, [SomethingBAD!](https://www.youtube.com/@something_BAD), for more electronics, embedded systems, and mechatronics projects.*
 
-*Looking for more DIY electronics kits? Visit the [SomethingBAD Studios Etsy Shop]([https://somethingbadstudios.etsy.com](https://somethingbadstudios.etsy.com)).*
+*Looking for more DIY electronics kits? Visit the [SomethingBAD Studios Etsy Shop](https://somethingbadstudios.etsy.com).*
 
 **SomethingBAD Studios LLC — "Something genius? Something built? Something BAD!"**
